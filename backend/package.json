@@ -1,0 +1,40 @@
+{
+  "devDependencies": {
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^25.6.0",
+    "@types/pg": "^8.20.0",
+    "drizzle-kit": "^0.31.10",
+    "tsc-watch": "^7.2.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "drizzle-orm": "^0.45.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "kafkajs": "^2.2.4",
+    "openid-client": "^5.7.1",
+    "pg": "^8.20.0",
+    "socket.io": "^4.8.3"
+  },
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Live Location Tracker Backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node dist/server",
+    "build": "tsc -p .",
+    "dev": "tsc-watch --onSuccess \"node dist/server\"",
+    "studio": "drizzle-kit studio",
+    "migrate": "drizzle-kit push"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
